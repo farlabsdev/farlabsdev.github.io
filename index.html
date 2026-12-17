@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Far Labs</title>
-<meta name="claude:search" content="Website developer Far Labs, studio aplikasi Android perorangan dari Indonesia. Menampilkan dua aplikasi: Todogym, pencatat latihan gym dengan avatar dan level, dan Woii!!!, pengingat galak yang menagih janji harian. Halaman profil developer dengan kontak, status aplikasi, dan kebijakan privasi, bisa dibaca dalam bahasa Indonesia dan Inggris.">
-<meta name="description" content="Far Labs: developer aplikasi Android dari Indonesia. Todogym dan Woii!!!.">
+<meta name="claude:search" content="Website developer Far Labs, studio aplikasi Android perorangan dari Indonesia. Menampilkan tiga produk: Kamutusi, tes kepribadian berbasis karakter profesi; Todogym, pencatat latihan gym dengan avatar dan level; dan Woii!!!, pengingat galak yang menagih janji harian. Ada daftar harga dalam Rupiah, syarat dan ketentuan, serta kebijakan pengembalian dana. Halaman profil developer dengan kontak, status aplikasi, dan kebijakan privasi, bisa dibaca dalam bahasa Indonesia dan Inggris.">
+<meta name="description" content="Far Labs: developer aplikasi dari Indonesia. Kamutusi, Todogym dan Woii!!!.">
 <link rel="icon" href="assets/todogym.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700;800&display=swap">
@@ -41,7 +41,8 @@ nav a:hover{color:var(--ink)}
 <header><div class="wrap">
   <a class="brand" href="#top"><i></i>FAR LABS</a>
   <nav>
-    <a class="hide-s" href="#apps"><span data-id>Aplikasi</span><span data-en>Apps</span></a>
+    <a class="hide-s" href="#apps"><span data-id>Produk</span><span data-en>Products</span></a>
+    <a class="hide-s" href="#harga"><span data-id>Harga</span><span data-en>Pricing</span></a>
     <a class="hide-s" href="#tentang"><span data-id>Tentang</span><span data-en>About</span></a>
     <a href="#kontak"><span data-id>Kontak</span><span data-en>Contact</span></a>
     <button id="lang" type="button" aria-label="Ganti bahasa / Switch language">EN</button>
@@ -77,9 +78,9 @@ nav a:hover{color:var(--ink)}
 <section class="hero" id="top"><div class="wrap">
   <div>
     <h1><span data-id>Aplikasi kecil yang bikin kamu beneran gerak.</span><span data-en>Small apps that actually get you moving.</span></h1>
-    <p><span data-id>Far Labs adalah developer aplikasi Android perorangan dari Indonesia. Sekarang sedang membuat dua aplikasi: Todogym dan Woii!!!.</span><span data-en>Far Labs is an independent Android developer from Indonesia, currently building two apps: Todogym and Woii!!!.</span></p>
+    <p><span data-id>Far Labs adalah developer aplikasi perorangan dari Indonesia. Produknya: Kamutusi (tes kepribadian), Todogym (latihan gym), dan Woii!!! (pengingat galak).</span><span data-en>Far Labs is an independent app developer from Indonesia, making Kamutusi (personality test), Todogym (gym training) and Woii!!! (the rude reminder).</span></p>
     <div class="cta">
-      <a class="btn v" href="#todogym"><span data-id>Lihat aplikasinya</span><span data-en>See the apps</span></a>
+      <a class="btn v" href="#apps"><span data-id>Lihat produknya</span><span data-en>See the products</span></a>
       <a class="btn o" href="#kontak"><span data-id>Hubungi</span><span data-en>Get in touch</span></a>
     </div>
   </div>
@@ -117,7 +118,34 @@ nav a:hover{color:var(--ink)}
 .steps small{font-size:13px;font-weight:700}
 @media(max-width:820px){.band .wrap{grid-template-columns:minmax(0,1fr)}.avs{height:340px}.feats{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band tg" id="apps"><div class="wrap" id="todogym">
+<style>
+.km{background:#fff8ee;color:#1c1712}
+.km .tag{background:#1c1712;color:#fff8ee}
+.km .feats li{background:#fff;border:1px solid #eadfcd}
+.km .btn.v{background:#1c1712;color:#fff8ee}.km .btn.o{border-color:#1c1712}
+.km h2 small{display:block;font:700 22px Archivo,sans-serif;margin-top:8px}
+.price{display:flex;align-items:baseline;gap:10px;margin:6px 0 18px}
+.price b{font:44px Anton,sans-serif}
+.price span{font-size:15px;color:#6b5f52}
+.jobs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.jobs div{background:#fff;border:1px solid #eadfcd;border-radius:14px;padding:14px 10px;text-align:center;font-weight:700;font-size:14px}
+.jobs div:nth-child(3n+1){background:#ffe6c2}.jobs div:nth-child(4n+2){background:#d9ecff}.jobs div:nth-child(5n+3){background:#e4f5d4}
+</style>
+<section class="band km" id="apps"><div class="wrap" id="kamutusi">
+  <div>
+    <span class="tag"><span data-id>Sudah bisa dipakai · web</span><span data-en>Live now · web</span></span>
+    <h2>Kamutusi<small><span data-id>Kamu tuh si apa?</span><span data-en>So which one are you?</span></small></h2>
+    <p class="lead"><span data-id>Tes kepribadian 10 menit berbasis model HEXACO. Hasilnya karakter profesi (12 profesi × 10 sifat), skor enam dimensi 0–100, gambar profil, penilaian teman, dan cek kecocokan.</span><span data-en>A 10-minute personality test based on the HEXACO model. You get a profession character (12 professions × 10 traits), six scores from 0 to 100, a profile picture, friend ratings and a compatibility check.</span></p>
+    <div class="price"><b>Rp10.000</b><span data-id>sekali bayar untuk laporan lengkap. Tesnya gratis.</span><span data-en>one-time, for the full report. The test is free.</span></div>
+    <div class="links">
+      <a class="btn v" href="https://kamutusi.pages.dev/"><span data-id>Coba tesnya</span><span data-en>Take the test</span></a>
+      <a class="btn o" href="https://kamutusi.pages.dev/privasi.html"><span data-id>Kebijakan privasi</span><span data-en>Privacy policy</span></a>
+    </div>
+  </div>
+  <div class="jobs" id="jobs" aria-label="12 karakter profesi"></div>
+</div></section>
+
+<section class="band tg"><div class="wrap" id="todogym">
   <div>
     <div class="logo"><img src="assets/todogym.png" alt="Logo Todogym"><span class="tag" style="margin:0"><span data-id>Beta · segera di Google Play</span><span data-en>Beta · coming to Google Play</span></span></div>
     <h2>Todogym</h2>
@@ -149,6 +177,50 @@ nav a:hover{color:var(--ink)}
 </div></section>
 
 <style>
+.pricing{padding:72px 0;border-top:1px solid var(--line)}
+.pricing h2{font-size:clamp(36px,5vw,56px);margin-bottom:8px}
+.pricing .sub{color:var(--mut);margin:0 0 24px}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.plans article{border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.plans article.on{border-color:var(--volt)}
+.plans h3{font-size:28px}
+.plans .p{font:36px Anton,sans-serif;color:var(--volt)}
+.plans ul{margin:0;padding-left:18px;color:var(--mut);font-size:15px}
+.plans .st{font-size:13px;font-weight:700;color:var(--mut)}
+.pricing .fine{color:var(--mut);font-size:14px;margin:18px 0 0}
+@media(max-width:820px){.plans{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="pricing" id="harga"><div class="wrap">
+  <h2><span data-id>Harga</span><span data-en>Pricing</span></h2>
+  <p class="sub"><span data-id>Semua harga dalam Rupiah dan sudah final, tanpa biaya tambahan. Metode pembayaran yang tersedia tampil saat checkout.</span><span data-en>All prices are in Indonesian Rupiah and final, with no extra fees. Available payment methods are shown at checkout.</span></p>
+  <div class="plans">
+    <article class="on">
+      <span class="st"><span data-id>Tersedia</span><span data-en>Available</span></span>
+      <h3><span data-id>Laporan lengkap Kamutusi</span><span data-en>Kamutusi full report</span></h3>
+      <div class="p">Rp10.000</div>
+      <ul>
+        <li><span data-id>Sekali bayar, terbuka selamanya untuk hasil tes kamu</span><span data-en>One-time payment, unlocked for good for your result</span></li>
+        <li><span data-id>Penjelasan lengkap enam dimensi kepribadian</span><span data-en>Full explanation of all six personality dimensions</span></li>
+        <li><span data-id>Tes, karakter, gambar profil, penilaian teman, dan cek kecocokan tetap gratis</span><span data-en>The test, character, profile picture, friend ratings and compatibility stay free</span></li>
+      </ul>
+    </article>
+    <article>
+      <span class="st"><span data-id>Beta</span><span data-en>Beta</span></span>
+      <h3>Todogym</h3>
+      <div class="p"><span data-id>Gratis</span><span data-en>Free</span></div>
+      <ul><li><span data-id>Semua fitur gratis selama masa beta</span><span data-en>Every feature is free during the beta</span></li></ul>
+    </article>
+    <article>
+      <span class="st"><span data-id>Sedang didesain</span><span data-en>In design</span></span>
+      <h3>Woii!!!</h3>
+      <div class="p"><span data-id>Segera</span><span data-en>Soon</span></div>
+      <ul><li><span data-id>Belum dijual</span><span data-en>Not on sale yet</span></li></ul>
+    </article>
+  </div>
+  <p class="fine"><span data-id>Dengan membayar, kamu menyetujui </span><span data-en>By paying you agree to the </span><a href="syarat.html"><span data-id>Syarat & Ketentuan</span><span data-en>Terms</span></a><span data-id> dan </span><span data-en> and the </span><a href="refund.html"><span data-id>Kebijakan Pengembalian Dana</span><span data-en>Refund Policy</span></a>.</p>
+</div></section>
+
+<style>
 .about{padding:72px 0;border-top:1px solid var(--line)}
 .about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
 .about h2{font-size:clamp(36px,5vw,56px)}
@@ -162,12 +234,12 @@ nav a:hover{color:var(--ink)}
 <section class="about" id="tentang"><div class="wrap">
   <div>
     <h2><span data-id>Tentang Far Labs</span><span data-en>About Far Labs</span></h2>
-    <p><span data-id>Far Labs dijalankan oleh satu orang developer di Indonesia. Aplikasinya lahir dari masalah sehari-hari sendiri: susah konsisten ke gym, dan gampang menunda janji ke diri sendiri. Setiap aplikasi dibuat untuk dipakai beneran: jelas, cepat, dan nggak ribet.</span><span data-en>Far Labs is run by a single developer in Indonesia. The apps come from everyday problems: staying consistent at the gym, and keeping promises to yourself. Each one is built to actually be used: clear, quick and simple.</span></p>
+    <p><span data-id>Far Labs dijalankan oleh satu orang developer di Indonesia. Produknya lahir dari hal sehari-hari: penasaran sama kepribadian sendiri, susah konsisten ke gym, dan gampang menunda janji ke diri sendiri. Setiap aplikasi dibuat untuk dipakai beneran: jelas, cepat, dan nggak ribet.</span><span data-en>Far Labs is run by a single developer in Indonesia. The products come from everyday things: curiosity about your own personality, staying consistent at the gym, and keeping promises to yourself. Each one is built to actually be used: clear, quick and simple.</span></p>
     <p><span data-id>Data pengguna disimpan seperlunya dan bisa dihapus kapan saja dari dalam aplikasi.</span><span data-en>User data is kept to what each app needs and can be deleted any time from inside the app.</span></p>
   </div>
   <div class="facts">
-    <div><b>2</b><span data-id>aplikasi sedang dibuat</span><span data-en>apps in progress</span></div>
-    <div><b>Android</b><span data-id>platform utama</span><span data-en>main platform</span></div>
+    <div><b>3</b><span data-id>produk</span><span data-en>products</span></div>
+    <div><b>Web · Android</b><span data-id>platform</span><span data-en>platforms</span></div>
     <div><b>ID · EN</b><span data-id>dua bahasa</span><span data-en>two languages</span></div>
     <div><b>2026</b><span data-id>berdiri</span><span data-en>founded</span></div>
   </div>
@@ -186,12 +258,12 @@ footer a{color:var(--mut)}
 </style>
 <section class="contact" id="kontak"><div class="wrap">
   <h2><span data-id>Ada masukan atau mau kerja sama?</span><span data-en>Feedback or want to work together?</span></h2>
-  <p><span data-id>Laporan bug, ide fitur, atau tawaran kerja sama (gym, personal trainer, komunitas), kirim saja lewat email.</span><span data-en>Bug reports, feature ideas or partnerships (gyms, personal trainers, communities): just send an email.</span></p>
+  <p><span data-id>Pertanyaan pembayaran, laporan bug, ide fitur, atau tawaran kerja sama, kirim saja lewat email. Biasanya dibalas dalam 2 hari kerja.</span><span data-en>Payment questions, bug reports, feature ideas or partnerships: just send an email. Usually answered within 2 working days.</span></p>
   <a class="mail" href="mailto:farlabs.dev@gmail.com">farlabs.dev@gmail.com</a><button id="copy" type="button"><span data-id>Salin</span><span data-en>Copy</span></button>
 </div></section>
 <footer><div class="wrap">
   <span>© <span id="yr">2026</span> Far Labs · Indonesia</span>
-  <span><a href="todogym/privacy.html"><span data-id>Privasi Todogym</span><span data-en>Todogym privacy</span></a> · <a href="todogym/hapus-akun.html"><span data-id>Hapus akun Todogym</span><span data-en>Delete Todogym account</span></a></span>
+  <span><a href="syarat.html"><span data-id>Syarat & Ketentuan</span><span data-en>Terms</span></a> · <a href="refund.html"><span data-id>Pengembalian dana</span><span data-en>Refunds</span></a> · <a href="https://kamutusi.pages.dev/privasi.html"><span data-id>Privasi Kamutusi</span><span data-en>Kamutusi privacy</span></a> · <a href="todogym/privacy.html"><span data-id>Privasi Todogym</span><span data-en>Todogym privacy</span></a> · <a href="todogym/hapus-akun.html"><span data-id>Hapus akun Todogym</span><span data-en>Delete Todogym account</span></a></span>
 </div></footer>
 
 <script>
@@ -214,6 +286,8 @@ footer a{color:var(--mut)}
   const li = (r) => `<li><b><span data-id>${esc(r[0])}</span><span data-en>${esc(r[1])}</span></b><span data-id>${esc(r[2])}</span><span data-en>${esc(r[3])}</span></li>`;
   document.getElementById('tgFeats').innerHTML = F.tg.map(li).join('');
   document.getElementById('woFeats').innerHTML = F.wo.map(li).join('');
+  const J = [['Auditor','Auditor'],['Negosiator','Negotiator'],['Konselor','Counselor'],['Pilot','Pilot'],['Content Creator','Content Creator'],['Programmer','Programmer'],['Guru','Teacher'],['Pengacara','Lawyer'],['Project Manager','Project Manager'],['Freelancer','Freelancer'],['Founder Startup','Startup Founder'],['Insinyur','Engineer']];
+  document.getElementById('jobs').innerHTML = J.map(([a, b]) => `<div><span data-id>Si ${esc(a)}</span><span data-en>${esc(b)}</span></div>`).join('');
   document.getElementById('yr').textContent = new Date().getFullYear();
 
   const root = document.documentElement, btn = document.getElementById('lang');
