@@ -32,7 +32,7 @@ nav a:hover{color:var(--ink)}
 /* home */
 .intro{padding:44px 0 30px}
 .intro h1{font-size:clamp(38px,7vw,72px);max-width:15ch}
-.intro p{color:var(--mut);font-size:18px;max-width:46ch;margin-top:14px}
+.intro p{text-wrap:balance;color:var(--mut);font-size:18px;max-width:46ch;margin-top:14px}
 .apps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding-bottom:56px}
 .app{position:relative;display:flex;flex-direction:column;border-radius:22px;overflow:hidden;transition:transform .15s}
 .app:hover{transform:translateY(-4px)}
