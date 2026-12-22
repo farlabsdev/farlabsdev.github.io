@@ -119,3 +119,14 @@ h1.tgname{font-size:clamp(46px,6vw,84px);flex-wrap:wrap}
 h1.tgname img,.tgname img{width:auto;max-width:none}
 h1.tgname img{height:.9em;width:.9em}
 .app .tgname img{width:40px;height:40px}
+
+/* Uji coba */
+.trial .tsteps{list-style:none;counter-reset:s;padding:0;margin:22px 0;display:grid;gap:14px;max-width:760px}
+.trial .tsteps li{counter-increment:s;position:relative;padding:16px 18px 16px 62px;border:var(--bw) solid var(--line);border-radius:16px;display:flex;flex-direction:column;gap:6px}
+.trial .tsteps li::before{content:counter(s);position:absolute;left:18px;top:16px;width:30px;height:30px;border-radius:50%;background:var(--go,#e4f51f);color:var(--on,#111);font-weight:800;display:grid;place-items:center}
+.trial .tsteps li .btn{align-self:flex-start;margin-top:6px}
+.trial .tsteps i{font-style:normal;font-weight:700}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-top:8px}
+.tcard{border:var(--bw) solid var(--line);border-radius:16px;padding:18px}
+.tcard h3{font-size:24px;margin:0 0 10px}.tcard .warn{color:var(--mut);font-size:14px;margin:0 0 10px}
+.tnote{color:var(--mut);font-size:14px;margin-top:18px;max-width:760px}
