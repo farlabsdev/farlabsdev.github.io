@@ -3,6 +3,7 @@
 const DOWNLOAD = {
   todogym: '',
   woii: '',
+  klang: '',
 };
 
 document.querySelectorAll('[data-app]').forEach((el) => {
