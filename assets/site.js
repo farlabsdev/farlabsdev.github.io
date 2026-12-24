@@ -4,6 +4,7 @@ const DOWNLOAD = {
   todogym: '',
   woii: '',
   klang: '',
+  nuvora: '',
 };
 
 document.querySelectorAll('[data-app]').forEach((el) => {

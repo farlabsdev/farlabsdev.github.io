@@ -137,3 +137,11 @@ h1.tgname img{height:.9em;width:.9em}
 .klang .btn.wait{color:#fff}
 .app.klang:hover{transform:none}
 .pic.ph img{max-width:210px}
+
+/* Nuvora: langit senja, kartu lebar di bawah */
+.nuvora{--ink:#fff4ea;--mut:#ecd3df;--line:#d9a7b4;--go:#ffd08a;--on:#3a1c1c;--bw:2px;background:linear-gradient(#1f1c4e,#4b2468 45%,#8f3560 80%,#b5485d);color:var(--ink)}
+.nuvora h2{font-family:Archivo,system-ui,sans-serif;font-weight:400;letter-spacing:-.03em}
+.nuvora .btn.wait{color:#fff4ea}
+.pic.nv{align-items:center;padding-top:20px}.pic.nv img{height:100%;width:auto;max-width:none}
+.app.nuvora:hover{transform:none}
+@media(min-width:861px){.app.nuvora{grid-column:1/-1;flex-direction:row;background:linear-gradient(100deg,#1f1c4e,#4b2468 45%,#8f3560 80%,#b5485d)}.app.nuvora .pic{flex:0 0 50%;height:300px;padding:24px 0}.app.nuvora .txt{justify-content:center;padding:28px 32px 28px 8px}.app.nuvora .txt .cta{margin-top:0}.app.nuvora .txt .btn{flex:0 0 auto;padding:0 24px}}
